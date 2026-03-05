@@ -1,0 +1,134 @@
+@import url("https://fonts.googleapis.com/css?family=Karla:regular,700,italic,700italic");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  /*  Primary */
+  --Teal500: hsl(179, 62%, 43%);
+  --Green400: hsl(71, 73%, 54%);
+  /* Neutral */
+  --Teal100: hsl(204, 43%, 93%);
+  --Gray500: hsl(218, 22%, 67%);
+  --White: hsl(0, 0%, 100%);
+}
+body {
+  min-height: 100svh;
+  background-color: var(--Teal100);
+  font-family: "Karla", sans-serif;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100svh;
+}
+.card {
+  margin: 5rem 0;
+  width: min(calc(100% - 3rem), 50rem);
+  border-radius: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+@media (min-width: 48em) {
+  .card {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+.card article {
+  display: flex;
+  flex-direction: column;
+  gap: calc(3rem / 2);
+  padding: clamp(1.5rem, 4vw, 3rem);
+  line-height: 1.6;
+}
+.info {
+  background-color: var(--White);
+}
+.info .title {
+  font-size: clamp(1.25rem, 3vw, 2.5rem);
+  font-weight: 700;
+  color: var(--Teal500);
+}
+.info .subtitle {
+  color: var(--Green400);
+  font-size: clamp(1rem, 3vw, 1.5rem);
+  font-weight: 700;
+}
+.info .description {
+  font-size: clamp(0.9rem, 3vw, 1.25rem);
+  font-weight: 400;
+  color: var(--Gray500);
+}
+@media (min-width: 48em) {
+  .card .bottom {
+    width: 100%;
+    display: flex;
+  }
+}
+.plan {
+  color: var(--Teal100);
+  background-color: var(--Teal500);
+}
+@media (min-width: 48em) {
+  .plan {
+    flex: 1;
+  }
+}
+.plan .subtitle {
+  font-size: clamp(1.25rem, 3vw, 1.5rem);
+  font-weight: 700;
+}
+.plan .num-text {
+  line-height: 1.5;
+}
+.plan .price {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.plan .price .num {
+  color: var(--White);
+  font-size: clamp(2.4rem, 4vw, 3rem);
+  font-weight: 700;
+}
+.plan .price .period {
+  color: var(--Teal100);
+  font-size: clamp(1rem, 3vw, 1.25rem);
+  font-weight: 400;
+}
+.plan .num-text .text {
+  color: var(--Teal100);
+}
+.plan .btn {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  padding: 1rem;
+  color: var(--White);
+  background-color: var(--Green400);
+  border-radius: 0.5rem;
+  font-size: clamp(1rem, 3vw, 1.25rem);
+  font-weight: 700;
+  box-shadow: 0.125rem 0.125rem 0.25rem color-mix(in srgb, var(--Gray500) 50%, transparent);
+}
+.why-us {
+  background-color: color-mix(in srgb, var(--Teal500) 75%, transparent);
+}
+@media (min-width: 48em) {
+  .why-us {
+    flex: 1;
+  }
+}
+.why-us .subtitle {
+  color: var(--White);
+  font-size: clamp(1.25rem, 3vw, 1.5rem);
+  font-weight: 700;
+}
+.why-us .list {
+  list-style: none;
+  color: var(--Teal100);
+}
